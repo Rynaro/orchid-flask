@@ -1,10 +1,10 @@
 # Orchid Flask Theme Plugin
 
-A Potions plugin for managing the Orchid Flask NeoVim colorscheme with customizable preferences.
+A Potions plugin for managing the alchemists-orchid NeoVim colorscheme with customizable preferences.
 
 ## Description
 
-This plugin integrates the beautiful Orchid Flask colorscheme into your Potions-managed NeoVim setup. It provides:
+This plugin integrates the beautiful alchemists-orchid colorscheme into your Potions-managed NeoVim setup. The plugin is named `orchid-flask`, because it's like a little orchid in a flask and provides:
 
 - Automatic theme installation via vim-plug
 - Customizable theme options
@@ -18,7 +18,15 @@ This plugin integrates the beautiful Orchid Flask colorscheme into your Potions-
 
 ## Installation
 
-### Via Potionfile (Recommended)
+### Via Potions Registry (Recommended)
+
+This plugin is available in the [Potions Plugin Registry](https://github.com/Rynaro/potions-shelf). The Potions CLI will automatically discover and install plugins from the registry:
+
+```bash
+potions plugin install orchid-flask
+```
+
+### Via Potionfile
 
 Add to your `~/.potions/Potionfile`:
 
@@ -35,7 +43,7 @@ potions plugin install
 ### Manual Installation
 
 ```bash
-./plugins.sh install orchid-flask
+./install.sh
 ```
 
 After installation, run `:PlugInstall` in NeoVim to download the theme.
@@ -110,6 +118,19 @@ Note: User configurations at `~/.potions/nvim/lua/theme/orchid-flask.lua` are pr
 ## License
 
 MIT
+
+## Plugin Manifest
+
+This plugin uses the new Potions plugin system with a YAML manifest format (`.potion` file). The manifest file `orchid-flask.potion` contains all plugin metadata including:
+
+- Plugin name, version, and description
+- Author and license information
+- Repository and homepage links
+- Tags for categorization
+- Dependencies and platform support
+- Installation scripts and hooks
+
+The manifest format follows the [Potions Plugin Registry](https://github.com/Rynaro/potions-shelf) specification for compatibility and submission to the centralized registry.
 
 ## Author
 
