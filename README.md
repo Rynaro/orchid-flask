@@ -1,10 +1,10 @@
 # Orchid Flask Theme Plugin
 
-A Potions plugin for managing the Orchid Flask NeoVim colorscheme with customizable preferences.
+A Potions plugin for managing the alchemists-orchid NeoVim colorscheme with customizable preferences.
 
 ## Description
 
-This plugin integrates the beautiful Orchid Flask colorscheme into your Potions-managed NeoVim setup. It provides:
+This plugin integrates the beautiful alchemists-orchid colorscheme into your Potions-managed NeoVim setup. The plugin is named `orchid-flask` and provides:
 
 - Automatic theme installation via vim-plug
 - Customizable theme options
