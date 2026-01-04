@@ -1,0 +1,19 @@
+# Potionfile for orchid-flask plugin
+# This file defines how the plugin is installed and managed by Potions
+
+plugin 'orchid-flask'
+
+# Installation script
+install: install.sh
+
+# Uninstallation script
+uninstall: uninstall.sh
+
+# Activation script
+activate: activate.sh
+
+# Deactivation script
+deactivate: deactivate.sh
+
+# Plugin metadata is defined in orchid-flask.potion
+
