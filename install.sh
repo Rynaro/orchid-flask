@@ -1,7 +1,7 @@
 #!/bin/bash
 
 PLUGIN_NAME="orchid-flask"
-PLUGIN_VERSION="1.0.0"
+PLUGIN_VERSION="0.1.0"
 PLUGIN_RELATIVE_FOLDER="$(dirname "$0")"
 
 # Source utilities script
