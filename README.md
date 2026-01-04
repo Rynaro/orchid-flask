@@ -4,7 +4,7 @@ A Potions plugin for managing the alchemists-orchid NeoVim colorscheme with cust
 
 ## Description
 
-This plugin integrates the beautiful alchemists-orchid colorscheme into your Potions-managed NeoVim setup. The plugin is named `orchid-flask` and provides:
+This plugin integrates the beautiful alchemists-orchid colorscheme into your Potions-managed NeoVim setup. The plugin is named `orchid-flask`, because it's like a little orchid in a flask and provides:
 
 - Automatic theme installation via vim-plug
 - Customizable theme options
@@ -131,17 +131,6 @@ This plugin uses the new Potions plugin system with a YAML manifest format (`.po
 - Installation scripts and hooks
 
 The manifest format follows the [Potions Plugin Registry](https://github.com/Rynaro/potions-shelf) specification for compatibility and submission to the centralized registry.
-
-## Registry Submission
-
-This plugin is prepared for submission to the Potions Plugin Registry. The plugin includes:
-
-- ✅ YAML manifest file (`orchid-flask.potion`)
-- ✅ Potionfile for plugin definition
-- ✅ Installation and lifecycle scripts
-- ✅ Proper versioning and metadata
-
-To submit this plugin to the registry, follow the guidelines in the [registry repository](https://github.com/Rynaro/potions-shelf/blob/main/CONTRIBUTING.md).
 
 ## Author
 

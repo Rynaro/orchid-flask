@@ -2,7 +2,7 @@ name: orchid-flask
 version: "0.1.0"
 description: "Potions plugin for managing the alchemists-orchid NeoVim colorscheme with customizable preferences"
 author: "Rynaro"
-repository: "https://github.com/Rynaro/potions-orchid-flask"
+repository: "https://github.com/Rynaro/orchid-flask"
 license: "MIT"
 tags:
   - nvim
