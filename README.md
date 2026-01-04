@@ -18,7 +18,15 @@ This plugin integrates the beautiful Orchid Flask colorscheme into your Potions-
 
 ## Installation
 
-### Via Potionfile (Recommended)
+### Via Potions Registry (Recommended)
+
+This plugin is available in the [Potions Plugin Registry](https://github.com/Rynaro/potions-shelf). The Potions CLI will automatically discover and install plugins from the registry:
+
+```bash
+potions plugin install orchid-flask
+```
+
+### Via Potionfile
 
 Add to your `~/.potions/Potionfile`:
 
@@ -35,7 +43,7 @@ potions plugin install
 ### Manual Installation
 
 ```bash
-./plugins.sh install orchid-flask
+./install.sh
 ```
 
 After installation, run `:PlugInstall` in NeoVim to download the theme.
@@ -110,6 +118,30 @@ Note: User configurations at `~/.potions/nvim/lua/theme/orchid-flask.lua` are pr
 ## License
 
 MIT
+
+## Plugin Manifest
+
+This plugin uses the new Potions plugin system with a YAML manifest format (`.potion` file). The manifest file `orchid-flask.potion` contains all plugin metadata including:
+
+- Plugin name, version, and description
+- Author and license information
+- Repository and homepage links
+- Tags for categorization
+- Dependencies and platform support
+- Installation scripts and hooks
+
+The manifest format follows the [Potions Plugin Registry](https://github.com/Rynaro/potions-shelf) specification for compatibility and submission to the centralized registry.
+
+## Registry Submission
+
+This plugin is prepared for submission to the Potions Plugin Registry. The plugin includes:
+
+- ✅ YAML manifest file (`orchid-flask.potion`)
+- ✅ Potionfile for plugin definition
+- ✅ Installation and lifecycle scripts
+- ✅ Proper versioning and metadata
+
+To submit this plugin to the registry, follow the guidelines in the [registry repository](https://github.com/Rynaro/potions-shelf/blob/main/CONTRIBUTING.md).
 
 ## Author
 
