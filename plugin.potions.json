@@ -1,0 +1,25 @@
+{
+  "name": "orchid-flask",
+  "version": "0.1.0",
+  "description": "NeoVim Orchid Flask colorscheme with customizable preferences",
+  "author": "Rynaro",
+  "license": "MIT",
+  "potions_min_version": "2.6.0",
+  "platforms": ["macos", "linux", "wsl", "termux"],
+  "dependencies": [],
+  "provides": {
+    "nvim": ["colorscheme"],
+    "shell": [],
+    "tmux": []
+  },
+  "hooks": {
+    "post_install": "",
+    "pre_uninstall": ""
+  },
+  "repository": "https://github.com/Rynaro/potions-orchid-flask",
+  "checksums": {
+    "install.sh": "",
+    "uninstall.sh": "",
+    "packages/theme.sh": ""
+  }
+}
